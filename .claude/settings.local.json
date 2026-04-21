@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(wc:*)",
+      "WebSearch",
+      "WebFetch(domain:langchain-ai.github.io)",
+      "WebFetch(domain:python.langchain.com)",
+      "WebFetch(domain:realpython.com)",
+      "WebFetch(domain:dev.to)",
+      "WebFetch(domain:www.godaddy.com)",
+      "WebFetch(domain:packaging.python.org)",
+      "WebFetch(domain:api.python.langchain.com)",
+      "WebFetch(domain:stackoverflow.com)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:pluggy.readthedocs.io)",
+      "WebFetch(domain:stevedore.readthedocs.io)",
+      "WebFetch(domain:medium.com)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "Bash(pip show:*)",
+      "Bash(python3:*)"
+    ]
+  }
+}
